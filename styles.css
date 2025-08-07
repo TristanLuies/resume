@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    color: #333;
+}
+
+.top-section {
+    background-color: #6C63FF;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+.header-text h1 {
+    margin: 0;
+    font-size: 2.2em;
+    background: rgba(255,255,255,0.15);
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+}
+.header-text p {
+    margin: 10px 0 15px;
+    font-size: 1.2em;
+}
+
+.download-btn {
+    background: #6C63FF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+    flex: 1;
+}
+.download-btn:hover {
+    background: #574bff;
+}
+
+section {
+    padding: 20px;
+    background: white;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+h2 {
+    border-bottom: 2px solid #6C63FF;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #6C63FF;
+    color: white;
+    padding: 8px 15px;
+    margin: 8px 5px;
+    border-radius: 20px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+form button {
+    background: #6C63FF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    flex: 1;
+}
+form button:hover {
+    background: #574bff;
+}
+
+.comment-box {
+    margin-top: 20px;
+}
+.comment {
+    background: #f1f1f1;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}

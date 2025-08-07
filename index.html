@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Resume</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+<div class="top-section">
+    <div class="header-text">
+        <h1>Tristan Luies S. Santos</h1>
+        <p>Web Developer</p>
+    </div>
+</div>
+
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a passionate person who can adapt quickly to different situations. I love playing online and offline games. My goal is to develop my own game one day. I also want to find the 7 dragon balls. I work hard to reach my dreams.</p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p><strong>Bamban Central Elementary School</strong></p>
+    <p><strong>Sto Nino Academy</strong></p>
+    <p><strong>Dominican College of Tarlac</strong></p>
+</section>
+
+
+<section class="skills">
+    <h2>Skills</h2>
+    <span>Teamwork</span>
+    <span>Problem-Solving</span>
+</section>
+
+
+<section>
+    <h2>Projects & Experience</h2>
+    <p><strong>Brochure:</strong> Designed a coffee menu for Coffee shop.</p>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+
+<section>
+    <h2>Leave a Comment</h2>
+    <form id="commentForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <textarea id="commentText" placeholder="Your Comment" rows="3" required></textarea>
+        <div class="form-buttons">
+            <button type="submit">Submit</button>
+            <a href="resume.pdf" class="download-btn" download>📄 Download Resume</a>
+        </div>
+    </form>
+    <div class="comment-box" id="commentsList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
